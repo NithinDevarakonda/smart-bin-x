@@ -1,0 +1,81 @@
+body {
+    font-family: Arial;
+    background: #e8f5e9;
+    margin: 0;
+    text-align: center;
+}
+
+/* TITLE */
+h1 {
+    color: #1b5e20;
+    margin: 10px;
+}
+
+/* NAVBAR */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background: #2e7d32;
+    padding: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+    padding: 20px;
+    max-height: 1000px;
+    overflow: hidden;
+    transition: all 0.5s ease;
+}
+
+/* HIDDEN ANIMATION */
+.hidden {
+    max-height: 0;
+    padding: 0;
+}
+
+/* BUTTON */
+button {
+    background: #388e3c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1b5e20;
+}
+
+/* CARDS */
+#cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    width: 200px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* INPUT */
+input, textarea {
+    padding: 10px;
+    width: 200px;
+}

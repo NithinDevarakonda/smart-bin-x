@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Bin X</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>SMART BIN X</h1>
+
+<nav>
+<ul>
+    <li onclick="showSection('home')">Home</li>
+    <li onclick="showSection('contact')">Contact</li>
+    <li onclick="getLocation()">📍 GPS</li>
+    <li onclick="showSection('chat')">🤖 AI Help</li>
+    <li onclick="showSection('complaint')">Complaint</li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <p><!-- Add paragraph 1 here --></p>
+    <p><!-- Add paragraph 2 here --></p>
+
+    <button onclick="showSection('cards')">START THE SURVEY</button>
+</section>
+
+<!-- CARDS -->
+<section id="cards" class="hidden"></section>
+
+<!-- CONTACT -->
+<section id="contact" class="hidden">
+<h2>District Helplines</h2>
+<ol>
+<li onclick="callNumber('9876543210')">KARIMNAGAR</li>
+<li onclick="callNumber('9876543211')">WARANGAL</li>
+<li onclick="callNumber('9876543212')">MAHABUBABAD</li>
+<li onclick="callNumber('9876543213')">HYDERABAD</li>
+<li onclick="callNumber('9876543214')">KHAMMAM</li>
+<li onclick="callNumber('9876543215')">NARSAMPET</li>
+<li onclick="callNumber('9876543216')">BHADRACHALAM</li>
+<li onclick="callNumber('9876543217')">NIZAMABAD</li>
+<li onclick="callNumber('9876543218')">SURYAPET</li>
+<li onclick="callNumber('9876543219')">SIDDHIPET</li>
+<li onclick="callNumber('9876543220')">MAHABUBNAGAR</li>
+<li onclick="callNumber('9876543221')">NALGONDA</li>
+</ol>
+</section>
+
+<!-- GPS -->
+<section id="gps" class="hidden">
+<h2>Your Location</h2>
+<p id="location"></p>
+</section>
+
+<!-- CHAT -->
+<section id="chat" class="hidden">
+<h2>AI Help Desk</h2>
+<input type="text" id="userInput" placeholder="Ask something...">
+<button onclick="chatBot()">Send</button>
+<p id="chatOutput"></p>
+</section>
+
+<!-- COMPLAINT -->
+<section id="complaint" class="hidden">
+<h2>Raise Complaint</h2>
+
+<input type="text" id="name" placeholder="Your Name"><br><br>
+<input type="text" id="area" placeholder="Area"><br><br>
+<textarea id="issue" placeholder="Describe Issue"></textarea><br><br>
+
+<button onclick="submitComplaint()">Submit</button>
+<p id="complaintMsg"></p>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
